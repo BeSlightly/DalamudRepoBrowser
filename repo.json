@@ -6,7 +6,7 @@
     "Description": "An interface for browsing and managing third party repositories.",
     "Changelog": "",
     "InternalName": "DalamudRepoBrowser",
-    "AssemblyVersion": "3.0.0.5",
+    "AssemblyVersion": "4.0.0.0",
     "RepoUrl": "https://github.com/BeSlightly/DalamudRepoBrowser",
     "ApplicableVersion": "any",
     "CategoryTags": [
@@ -17,12 +17,12 @@
     "ImageUrls": [
       ""
     ],
-    "DownloadLinkInstall": "https://github.com/BeSlightly/DalamudRepoBrowser/releases/download/v3.0.0.5/latest.zip",
+    "DownloadLinkInstall": "https://github.com/BeSlightly/DalamudRepoBrowser/releases/download/v4.0.0.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/BeSlightly/DalamudRepoBrowser/releases/download/v3.0.0.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/BeSlightly/DalamudRepoBrowser/releases/download/v3.0.0.5/latest.zip",
-    "DownloadCount": 360,
-    "LastUpdate": 1784690781
+    "DownloadLinkUpdate": "https://github.com/BeSlightly/DalamudRepoBrowser/releases/download/v4.0.0.0/latest.zip",
+    "DownloadCount": 525,
+    "LastUpdate": 1796610928
   }
 ]
